@@ -6,7 +6,7 @@ Reducing the cost of hardware redundancy and accuracy
 
 ## Context / Specific Field / Scope
 
-Power systems (Solar Panels, Powerplants)
+Motors in Aerospace Systems
 
 ## Concept / Product and Components
 
@@ -16,4 +16,3 @@ Power systems (Solar Panels, Powerplants)
 
 ## Claims
 - 2x reduction in cost
-- 
